@@ -1,6 +1,6 @@
 
 // Cor usada nos quadrados. Altere aqui para experimentar com outras cores.
-const squareColor = '#475569';
+const squareColor = '#e72525';
 
 // Gera o SVG de quadrados em grade uniforme.
 function generateSquaresSVG(options) {
